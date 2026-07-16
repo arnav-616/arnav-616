@@ -1,0 +1,16 @@
+<svg width="800" height="24" viewBox="0 0 800 24" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="section divider">
+  <defs>
+    <linearGradient id="fadeLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e4e4e7" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#e4e4e7" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="fadeRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e4e4e7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#e4e4e7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <line x1="0" y1="12" x2="372" y2="12" stroke="url(#fadeLeft)" stroke-width="1"/>
+  <rect x="396" y="8" width="8" height="8" fill="none" stroke="#a1a1aa" stroke-width="1" transform="rotate(45 400 12)"/>
+  <line x1="428" y1="12" x2="800" y2="12" stroke="url(#fadeRight)" stroke-width="1"/>
+</svg>
