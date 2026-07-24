@@ -242,18 +242,7 @@ Collaborative rebuild — front-end pages complete.
 
 ## <img src="assets/icons/stats.svg" width="18" height="18" style="vertical-align:-3px"/>&nbsp; GitHub Stats
 
-<table align="center">
-<tr>
-<td><img src="https://github-readme-stats.vercel.app/api?username=arnav-616&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=F5F5F7&text_color=A1A1AA&icon_color=71717A&border_radius=10&hide=stars&count_private=true" height="165"/></td>
-<td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arnav-616&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=F5F5F7&text_color=A1A1AA&border_radius=10&langs_count=8" height="165"/></td>
-</tr>
-</table>
-
 <img src="https://streak-stats.demolab.com?user=arnav-616&hide_border=true&background=0A0A0A&stroke=27272A&ring=E4E4E7&fire=E4E4E7&currStreakLabel=E4E4E7&sideNums=A1A1AA&currStreakNum=F5F5F7&sideLabels=71717A&dates=52525B&border_radius=10" width="90%"/>
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=arnav-616&theme=gitdimmed&no-frame=true&no-bg=true&column=6&margin-w=10&margin-h=10" width="90%"/>
 
 <br/><br/>
 
